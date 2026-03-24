@@ -24,6 +24,6 @@ def player_game():
         if prompt == 'Y' or prompt == 'y':
             print("Here's your roll: " + str(dice_roll()))
         else:
-            print("Thank you for playing!!")
+            print("Thank you so much for playing!!")
             break
 player_game()
